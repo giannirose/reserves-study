@@ -61,12 +61,28 @@ h2 {
   padding-left: 1.25rem;
 }
 
+.steps ul {
+  margin-block-start: .25rem;
+  margin-block-end: .5rem;
+}
+
 .steps li {
   margin-bottom: .25rem;
 }
 
 .steps a {
   color: var(--navy);
+}
+
+.steps p {
+  margin-block-start: .25rem;
+  margin-block-end: .25rem;
+}
+
+.text-indent {
+  margin-inline-start: 3rem;
+  margin-inline-end: 3rem;
+  font-style: italic;
 }
 
 .drop-zone {
