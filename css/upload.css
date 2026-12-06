@@ -297,3 +297,7 @@ h2 {
 .json-links a {
   color: var(--navy);
 }
+
+.align-right {
+    text-align: right;
+}
